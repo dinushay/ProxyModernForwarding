@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Universal single-JAR Fabric server mod adding Velocity Modern Player Information Forwarding support across Minecraft 1.14.4 through 26.4+ without requiring Fabric API.",
+  "authors": [
+    "dinushay"
+  ],
+  "contact": {
+    "homepage": "https://github.com/dinushay/ProxyModernForwarding",
+    "sources": "https://github.com/dinushay/ProxyModernForwarding"
+  },
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "dev.fabricmodernforwarding.FabricModernForwardingMod"
+    ]
+  },
+  "mixins": [
+    "fabric-modern-forwarding.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.12.0"
+  }
+}
